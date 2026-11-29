@@ -749,11 +749,11 @@ upper probability threshold $t_U=80\%$, i.e.,
 \Pr(p_E>p_1)>t_U.
 \]
 
-Likewise, we declare futility early if the the posterior probability that the
-observed response rate, $p_E$, is less than some predefined efficacy threshold,
-$p_0=20\%$, is smaller than some lower probability threshold $t_L=60\%$, i.e.,
+Likewise, we declare futility early if the posterior probability that the
+observed response rate, $p_E$, is less than some predefined futility threshold,
+$p_0=20\%$, exceeds some lower probability threshold $t_L=60\%$, i.e.,
 \[
-\Pr(p_E<p_0)<t_L.
+\Pr(p_E<p_0)>t_L.
 \]
 Following the usual Bayesian framework, we need to specify a prior distribution
 for the unknown response rate $p_E$ and so we place a $\text{Beta}(1,1)$ prior
